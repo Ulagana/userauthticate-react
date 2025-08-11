@@ -1,0 +1,28 @@
+2025-08-08T10:17:00.212Z [[31merror[39m]: Instagram publish error: this.createContainer is not a function
+2025-08-08T10:17:00.218Z [[31merror[39m]: Publish to instagram failed: this.createContainer is not a function
+2025-08-08T10:21:01.298Z [[31merror[39m]: Instagram publish error: Request failed with status code 400
+2025-08-08T10:21:01.300Z [[31merror[39m]: Publish to instagram failed: Request failed with status code 400
+2025-08-08T10:23:01.501Z [[31merror[39m]: Instagram publish error: Request failed with status code 400
+2025-08-08T10:23:01.504Z [[31merror[39m]: Publish to instagram failed: Request failed with status code 400
+2025-08-08T10:31:01.545Z [[31merror[39m]: Instagram publish error: Request failed with status code 400
+2025-08-08T10:31:01.550Z [[31merror[39m]: Publish to instagram failed: Request failed with status code 400
+2025-08-08T10:33:01.342Z [[31merror[39m]: Instagram publish error: Request failed with status code 400
+2025-08-08T10:33:01.344Z [[31merror[39m]: Publish to instagram failed: Request failed with status code 400
+2025-08-08T10:37:01.453Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T10:37:01.456Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T10:38:01.629Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T10:38:01.631Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T10:53:02.058Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T10:53:02.072Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T11:45:06.736Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T11:45:06.742Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T11:46:09.055Z [[31merror[39m]: Instagram publish error: Request failed with status code 400
+2025-08-08T11:46:09.056Z [[31merror[39m]: Publish to instagram failed: Request failed with status code 400
+2025-08-08T11:54:09.349Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T11:54:09.352Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T13:25:01.725Z [[31merror[39m]: Publish to facebook failed: Failed to post to Facebook
+2025-08-08T13:25:02.453Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T13:25:02.454Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T13:41:02.272Z [[31merror[39m]: Instagram publish error: Failed to post to Instagram
+2025-08-08T13:41:02.282Z [[31merror[39m]: Publish to instagram failed: Failed to post to Instagram
+2025-08-08T13:41:02.743Z [[31merror[39m]: Publish to facebook failed: Failed to post to Facebook
